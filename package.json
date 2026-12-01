@@ -63,5 +63,8 @@
     "extension": true,
     "outputDir": "jupyterlab_redis_theme/labextension",
     "themePath": "style/index.css"
+  },
+  "engines": {
+    "node": ">=20"
   }
 }
