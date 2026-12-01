@@ -1,0 +1,13 @@
+node_modules/
+lib/
+*.tsbuildinfo
+jupyterlab_redis_theme/labextension
+jupyterlab_redis_theme/_version.py
+dist/
+*.egg-info/
+__pycache__/
+.pnp.*
+.yarn/
+build/
+.venv/
+.DS_Store
