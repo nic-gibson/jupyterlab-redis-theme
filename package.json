@@ -24,7 +24,7 @@
   },
   "files": [
     "lib/**/*.{d.ts,js,js.map}",
-    "style/**/*.{css,svg,woff2}"
+    "style/**/*.{css,svg,woff2,txt}"
   ],
   "main": "lib/index.js",
   "types": "lib/index.d.ts",

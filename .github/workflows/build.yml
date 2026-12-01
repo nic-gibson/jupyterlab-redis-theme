@@ -21,9 +21,13 @@ jobs:
           python -m pip install --upgrade build twine
           python -m build
           twine check dist/*
-      - name: Check the wheel contains the labextension
+      - name: Check the wheel contains the theme, fonts and font licences
         run: |
-          python -m zipfile -l dist/*.whl | grep 'share/jupyter/labextensions/jupyterlab-redis-theme/themes/'
+          python -m zipfile -l dist/*.whl > wheel.txt
+          grep 'labextensions/jupyterlab-redis-theme/themes/jupyterlab-redis-theme/index.css' wheel.txt
+          [ "$(grep -c '\.woff2' wheel.txt)" -eq 5 ]
+          grep 'labextensions/jupyterlab-redis-theme/licenses/OFL-SpaceGrotesk.txt' wheel.txt
+          grep 'labextensions/jupyterlab-redis-theme/licenses/OFL-SpaceMono.txt' wheel.txt
       - uses: actions/upload-artifact@v4
         with:
           name: dist

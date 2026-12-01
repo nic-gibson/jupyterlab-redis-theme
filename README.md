@@ -39,15 +39,29 @@ fails the build if one drops below AA.
   navy/neutral fills with a Hyper edge, per the brand guide's button pattern.
   Hyper drives tab indicators, the cursor, focus rings and active cell borders.
 - **No generated red scale.** Selections and tints are mixes of `#B9C2C6`.
-- **Fonts:** Space Grotesk (UI) and Space Mono (code), loaded from Google Fonts.
-  For offline use, download the woff2 files into `style/`, add `@font-face`
-  rules and drop the `@import` in `scripts/generate_css.py`.
+- **Fonts:** Space Grotesk (UI) and Space Mono (code) are bundled as woff2 in
+  `style/fonts/`, so the theme works offline and makes no Google Fonts requests.
+  See [Third-party fonts](#third-party-fonts).
 - **Logo:** not shipped (brand guide: never recreate it). Download the official
   `Redis_Mark_*_RGB.svg` from <https://brand.redis.io/document/18>, save as
   `style/redis-mark.svg`, and uncomment the logo block in the generator.
 - **Deviations from the web brand guide:** the 44px target applies to dialog
   buttons only (JupyterLab toolbars are dense by design); spacing is JupyterLab's
   own grid, not 8px.
+
+## Third-party fonts
+
+The fonts in `style/fonts/` are not covered by this package's BSD-3-Clause
+licence. Both are distributed under the SIL Open Font License 1.1:
+
+- Space Grotesk, Copyright 2020 The Space Grotesk Project Authors
+  (<https://github.com/floriankarsten/space-grotesk>): `style/fonts/OFL-SpaceGrotesk.txt`
+- Space Mono, Copyright 2016 The Space Mono Project Authors
+  (<https://github.com/googlefonts/spacemono>): `style/fonts/OFL-SpaceMono.txt`
+
+The font files are unmodified upstream woff2 files. The licence texts ship in
+the wheel under `share/jupyter/labextensions/jupyterlab-redis-theme/licenses/`.
+If you replace or subset a font, re-read its OFL first.
 
 ## Provisional values — needs design review
 

@@ -33,6 +33,8 @@ exclude = [".github", "binder"]
 [tool.hatch.build.targets.wheel.shared-data]
 "jupyterlab_redis_theme/labextension" = "share/jupyter/labextensions/jupyterlab-redis-theme"
 "install.json" = "share/jupyter/labextensions/jupyterlab-redis-theme/install.json"
+"style/fonts/OFL-SpaceGrotesk.txt" = "share/jupyter/labextensions/jupyterlab-redis-theme/licenses/OFL-SpaceGrotesk.txt"
+"style/fonts/OFL-SpaceMono.txt" = "share/jupyter/labextensions/jupyterlab-redis-theme/licenses/OFL-SpaceMono.txt"
 
 [tool.hatch.build.hooks.version]
 path = "jupyterlab_redis_theme/_version.py"
